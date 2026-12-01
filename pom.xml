@@ -11,8 +11,8 @@
 	<description>Usage: mvn -Pcopy-jars</description>
 
 	<properties>
-		<jdplus-main.version>3.9.0</jdplus-main.version>
-        <protobuf.version>4.36.1</protobuf.version>
+		<jdplus-main.version>3.9.1-SNAPSHOT</jdplus-main.version>
+        <protobuf.version>4.36.2</protobuf.version>
 	</properties>
 
 	<dependencies>
