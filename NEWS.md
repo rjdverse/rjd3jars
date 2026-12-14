@@ -7,6 +7,12 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.0.7] - 2026-12-14
+
+### Changed
+
+- Updated jdplus-main JARS from 3.9.1-SNAPSHOT to [3.10.0](https://github.com/jdemetra/jdplus-main/releases/tag/v3.10.0)
+
 ## [0.0.6] - 2026-09-18
 
 ### Added
@@ -64,7 +70,8 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 * Initial JARS related to version [33.1](https://github.com/protocolbuffers/protobuf/releases/tag/v33.1)
 
-[Unreleased]: https://github.com/rjdverse/rjd3jars/compare/v0.0.6...HEAD
+[Unreleased]: https://github.com/rjdverse/rjd3jars/compare/v0.0.7...HEAD
+[0.0.7]: https://github.com/rjdverse/rjd3jars/compare/v0.0.6...v0.0.7
 [0.0.6]: https://github.com/rjdverse/rjd3jars/compare/v0.0.5...v0.0.6
 [0.0.5]: https://github.com/rjdverse/rjd3jars/compare/v0.0.4...v0.0.5
 [0.0.4]: https://github.com/rjdverse/rjd3jars/compare/v0.0.3...v0.0.4
