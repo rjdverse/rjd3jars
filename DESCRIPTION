@@ -1,12 +1,16 @@
 Type: Package
 Package: rjd3jars
 Title: External jars for 'rjdverse' R Packages
-Version: 0.0.7.9000
-Authors@R: 
-    person(given = "Tanguy", 
+Version: 0.0.7
+Authors@R: c(person(given = "Tanguy", 
            family = "Barthelemy", role = c("aut", "cre", "cph"),
-           email = "timeserieswithjdemetraandr@gmail.com")
-Description: It provides external jars required for the 'rjdverse' (as 'rjd3toolkit', 'rjd3x13' and 'rjd3tramoseats').
+           email = "timeserieswithjdemetraandr@gmail.com"),
+            person(given = "Eulalie", 
+           family = "Delaune", role = c("aut"),
+           email = "eulalie.delaune-virrion@insee.fr"))
+Description: It provides external jars required for the 'rjdverse' (as
+    'rjd3toolkit', 'rjd3x13' and 'rjd3tramoseats').
+License: EUPL
 URL: https://github.com/rjdverse/rjd3jars,
     https://rjdverse.github.io/rjd3jars/
 BugReports: https://github.com/rjdverse/rjd3jars/issues
@@ -14,16 +18,15 @@ Depends:
     R (>= 4.1)
 Imports:
     rJava (>= 1.0-6)
-License: EUPL
+Suggests: 
+    spelling
+Config/roxygen2/version: 8.1.1
 Encoding: UTF-8
+Language: en-GB
+Roxygen: list(markdown = TRUE)
+SystemRequirements: Java (>= 21)
 Collate: 
     'rjd3jars-package.R'
     'java.R'
     'utils.R'
     'zzz.R'
-Roxygen: list(markdown = TRUE)
-SystemRequirements: Java (>= 21)
-Config/roxygen2/version: 8.1.0
-Suggests: 
-    spelling
-Language: en-GB

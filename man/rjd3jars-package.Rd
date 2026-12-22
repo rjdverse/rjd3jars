@@ -23,6 +23,7 @@ Useful links:
 Authors:
 \itemize{
   \item Tanguy Barthelemy \email{timeserieswithjdemetraandr@gmail.com} [copyright holder]
+  \item Eulalie Delaune \email{eulalie.delaune-virrion@insee.fr}
 }
 
 }

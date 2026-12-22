@@ -1,3 +1,12 @@
+## Submission of {rjd3jars} v0.0.7 - 2026-12-11
+
+### R CMD check results
+
+* checked on windows, mac, ubuntu
+
+0 errors | 0 warnings | 0 note
+
+
 ## Submission of {rjd3jars} v0.0.6 - 2026-09-18
 
 ### Changes
